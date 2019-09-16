@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "health-inspector-records": {
+    "health-inspector-records-host": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -71,18 +71,18 @@
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
           "options": {
-            "browserTarget": "health-inspector-records:build"
+            "browserTarget": "health-inspector-records-host:build"
           },
           "configurations": {
             "production": {
-              "browserTarget": "health-inspector-records:build:production"
+              "browserTarget": "health-inspector-records-host:build:production"
             }
           }
         },
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "health-inspector-records:build"
+            "browserTarget": "health-inspector-records-host:build"
           }
         },
         "test": {
@@ -119,11 +119,11 @@
           "builder": "@angular-devkit/build-angular:protractor",
           "options": {
             "protractorConfig": "e2e/protractor.conf.js",
-            "devServerTarget": "health-inspector-records:serve"
+            "devServerTarget": "health-inspector-records-host:serve"
           },
           "configurations": {
             "production": {
-              "devServerTarget": "health-inspector-records:serve:production"
+              "devServerTarget": "health-inspector-records-host:serve:production"
             }
           }
         },
@@ -134,5 +134,5 @@
       }
     }
   },
-  "defaultProject": "health-inspector-records"
+  "defaultProject": "health-inspector-records-host"
 }
