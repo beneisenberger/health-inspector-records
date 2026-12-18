@@ -1,0 +1,15 @@
+import { inject } from '@angular/core';
+import { CanActivateFn, Router } from '@angular/router';
+import { toObservable } from '@angular/core/rxjs-interop';
+import { filter, map, take } from 'rxjs';
+import { AuthService } from '../auth.service';
+
+export const adminGuard: CanActivateFn = () => {
+  const auth = inject(AuthService);
+  const router = inject(Router);
+  return toObservable(auth.ready).pipe(
+    filter(Boolean),
+    take(1),
+    map(() => (auth.isAdmin() ? true : router.createUrlTree(['/admin/login'])))
+  );
+};
