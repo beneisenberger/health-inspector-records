@@ -4,6 +4,7 @@ import { Release } from './models';
 export const SEED_RELEASES: Release[] =  [
   {
     "id": "hi-013",
+    "youtubeMusicUrl": "https://music.youtube.com/browse/MPREb_gbVBkq2gqyh",
     "artist": "Ben Eisenberger",
     "title": "Ben Eisenberger Chamber Group",
     "year": 2025,
@@ -18,12 +19,13 @@ export const SEED_RELEASES: Release[] =  [
         "stock": 213
       },
       {
-        "type": "Vinyl LP + Soloists LP bundle",
+        "type": "Vinyl LP + Soloists LP (Plastic Miracles) bundle",
         "price": 30,
         "stock": 46
       }
     ],
     "order": 13,
+    "spotifyUrl": "https://open.spotify.com/album/5I7iHSJtt2dzwisKAc5k7e",
     "appleMusicUrl": "https://music.apple.com/us/album/ben-eisenberger-chamber-group/1812739274",
     "discogsUrl": "https://www.discogs.com/release/38918623-Ben-Eisenberger-Ben-Eisenberger-Chamber-Group"
   },
@@ -53,6 +55,7 @@ export const SEED_RELEASES: Release[] =  [
   },
   {
     "id": "hi-010",
+    "youtubeMusicUrl": "https://music.youtube.com/browse/MPREb_k32B18K49DE",
     "artist": "Tom Bartolomei",
     "title": "Red Line",
     "year": 2019,
@@ -74,6 +77,7 @@ export const SEED_RELEASES: Release[] =  [
   },
   {
     "id": "hi-009",
+    "youtubeMusicUrl": "https://music.youtube.com/browse/MPREb_JkdZU6mngfn",
     "artist": "Screaming Plastic",
     "title": "Screaming Plastic",
     "year": 2019,
@@ -95,6 +99,7 @@ export const SEED_RELEASES: Release[] =  [
   },
   {
     "id": "hi-008",
+    "youtubeMusicUrl": "https://music.youtube.com/browse/MPREb_fmIVNOyKHdZ",
     "artist": "Hussies",
     "title": "Fast",
     "year": 2019,
@@ -116,6 +121,7 @@ export const SEED_RELEASES: Release[] =  [
   },
   {
     "id": "hi-007",
+    "youtubeMusicUrl": "https://music.youtube.com/browse/MPREb_d6Tt4GxBLcH",
     "artist": "Ben Eisenberger",
     "title": "Three Islands",
     "year": 2018,
@@ -142,6 +148,7 @@ export const SEED_RELEASES: Release[] =  [
   },
   {
     "id": "hi-006",
+    "youtubeMusicUrl": "https://music.youtube.com/browse/MPREb_JFDjGPkKi6b",
     "artist": "FiFi NoNo",
     "title": "FiFi NoNo",
     "year": 2018,
@@ -163,6 +170,7 @@ export const SEED_RELEASES: Release[] =  [
   },
   {
     "id": "hi-005",
+    "youtubeMusicUrl": "https://music.youtube.com/browse/MPREb_uchdw41utvQ",
     "artist": "Hussies",
     "title": "Nowhere",
     "year": 2017,
@@ -205,6 +213,7 @@ export const SEED_RELEASES: Release[] =  [
   },
   {
     "id": "hi-003",
+    "youtubeMusicUrl": "https://music.youtube.com/browse/MPREb_EwXE0vvzi2k",
     "artist": "FiFi NoNo",
     "title": "Songs for the Anxious",
     "year": 2017,
@@ -247,6 +256,7 @@ export const SEED_RELEASES: Release[] =  [
   },
   {
     "id": "hi-001",
+    "youtubeMusicUrl": "https://music.youtube.com/browse/MPREb_OCC5QS6KOOD",
     "artist": "Hussies",
     "title": "Going",
     "year": 2016,

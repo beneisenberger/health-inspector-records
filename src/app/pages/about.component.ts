@@ -16,11 +16,10 @@ import { Component } from '@angular/core';
       </p>
       <h2>Open for submissions</h2>
       <p>
-        We're always looking for new music. If you make something you think belongs here, email us a link to your music
-        and a few words about yourself at
+        We're always looking for new music. If you made something that you'd like help putting out, email us at
         <a href="mailto:healthinspectorrecords@gmail.com">healthinspectorrecords@gmail.com</a>.
       </p>
     </div>
   `
 })
-export class AboutComponent {}
+export class AboutComponent { }

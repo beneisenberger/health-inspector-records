@@ -12,7 +12,19 @@ import { SEED_POSTS } from './seed-posts';
 export class DataService {
   // Raw Firestore releases (admin uses this); the public site falls back to the built-in catalog while it's empty.
   readonly storedReleases = signal<Release[]>([]);
-  readonly releases = computed(() => (this.storedReleases().length || !this.releasesLoaded() ? this.storedReleases() : SEED_RELEASES));
+  readonly releases = computed(() => {
+    const stored = this.storedReleases();
+    if (!stored.length) return this.releasesLoaded() ? SEED_RELEASES : stored;
+    // Streaming links missing in Firestore fall back to the built-in catalog so new links show without a re-import.
+    const keys = ['spotifyUrl', 'appleMusicUrl', 'youtubeMusicUrl', 'tidalUrl', 'amazonMusicUrl', 'discogsUrl'] as const;
+    return stored.map((r) => {
+      const seed = SEED_RELEASES.find((s) => s.id === r.id);
+      if (!seed) return r;
+      const merged: Release = { ...r };
+      for (const k of keys) if (!merged[k] && seed[k]) merged[k] = seed[k];
+      return merged;
+    });
+  });
   readonly posts = signal<Post[]>(db ? [] : SEED_POSTS);
   readonly releasesLoaded = signal(!db);
   readonly postsLoaded = signal(!db);

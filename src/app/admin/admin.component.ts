@@ -73,6 +73,9 @@ type Tab = 'posts' | 'releases' | 'orders' | 'messages';
             <label>Bandcamp URL <input name="bandcamp" [(ngModel)]="r.bandcampUrl" /></label>
             <label>Spotify URL <input name="spotify" [(ngModel)]="r.spotifyUrl" /></label>
             <label>Apple Music URL <input name="apple" [(ngModel)]="r.appleMusicUrl" /></label>
+            <label>YouTube Music URL <input name="ytmusic" [(ngModel)]="r.youtubeMusicUrl" /></label>
+            <label>Tidal URL <input name="tidal" [(ngModel)]="r.tidalUrl" /></label>
+            <label>Amazon Music URL <input name="amazon" [(ngModel)]="r.amazonMusicUrl" /></label>
             <label>Discogs URL <input name="discogs" [(ngModel)]="r.discogsUrl" /></label>
             <fieldset>
               <legend>Formats for sale (set stock to 0 to mark sold out)</legend>

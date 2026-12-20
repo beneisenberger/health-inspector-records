@@ -15,6 +15,9 @@ export interface Release {
   bandcampUrl: string;
   spotifyUrl?: string;
   appleMusicUrl?: string;
+  youtubeMusicUrl?: string;
+  tidalUrl?: string;
+  amazonMusicUrl?: string;
   discogsUrl?: string;
   formats: Format[];
   order: number; // higher shows first
